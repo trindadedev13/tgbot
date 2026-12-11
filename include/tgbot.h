@@ -106,7 +106,7 @@ struct cJSON *_Nullable tg_request (struct telegram_api_t *_Nonnull api,
 
 /**
  * Get's the updates from your bot
- * NOTE: fow now, it only supports message updates
+ * NOTE: for now, it only supports message updates
  *
  * @api:     current telegram api instance
  * @offset:  id of the first update to be returned.
@@ -125,6 +125,7 @@ struct cJSON *_Nullable tg_get_updates_raw (
 struct cJSON *_Nullable tg_send_message_raw (
     struct telegram_api_t *_Nonnull api, const char *_Nonnull text,
     int64_t chat_id, int64_t reply_id);
+
 /**
  * Parses the user structure from Telegram API
  *
